@@ -6,14 +6,14 @@
   IgnorableNamespaces="uap rescap">
 
   <Identity
-    Name="DolphinPS2.NeoKrug"
-    Publisher="CN=DolphinPS2"
-    Version="3.4.0.0"
+    Name="DolphinPS2.558682DE1D4CD"
+    Publisher="CN=3C43DBA0-260B-4871-841B-034314A5747D"
+    Version="3.4.1.0"
     ProcessorArchitecture="x64" />
 
   <Properties>
     <DisplayName>NeoKrug - Screen Rotate HUD</DisplayName>
-    <PublisherDisplayName>DolphinPS2</PublisherDisplayName>
+    <PublisherDisplayName>Dolphin_PS2</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 
