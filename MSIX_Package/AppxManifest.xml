@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Package
-  xmlns="http://schemas.://microsoft.com/foundation/windows10"
-  xmlns:uap="http://schemas.://microsoft.com/uap/windows10"
-  xmlns:rescap="http://schemas.://microsoft.com/foundation/windows10/restrictedcapabilities"
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   IgnorableNamespaces="uap rescap">
 
-  
+  <Identity
+    Name="DolphinPS2.NeoKrug"
+    Publisher="CN=DolphinPS2"
+    Version="3.3.0.0"
+    ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>NeoKrug — Screen Rotate HUD</DisplayName>
+    <DisplayName>NeoKrug - Screen Rotate HUD</DisplayName>
     <PublisherDisplayName>DolphinPS2</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -25,10 +29,10 @@
   <Applications>
     <Application Id="NeoKrugApp" Executable="NeoKrug.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="NeoKrug — Screen Rotate HUD"
+        DisplayName="NeoKrug - Screen Rotate HUD"
         Description="Neon glass HUD controller for instant screen rotation, smart mouse axis compensation, and Windows 11 taskbar positioning"
         BackgroundColor="transparent"
-        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square15x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">
         <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" Square310x310Logo="Assets\Square310x310Logo.png" />
       </uap:VisualElements>
