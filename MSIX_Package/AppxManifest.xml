@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <uap:Package xmlns:uap="http://microsoft.com" xmlns:rescap="http://microsoft.com/restrictedcapabilities" IgnorableNamespaces="uap rescap">
   <uap:Identity Name="DolphinPS2.NeoKrug" Publisher="CN=DolphinPS2" Version="3.3.0.0" ProcessorArchitecture="x64" />
   <uap:Properties>
