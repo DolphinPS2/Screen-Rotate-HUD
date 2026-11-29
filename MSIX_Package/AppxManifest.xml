@@ -1,26 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
-<uap:Package xmlns:uap="http://microsoft.com" xmlns:rescap="http://microsoft.com/restrictedcapabilities" IgnorableNamespaces="uap rescap">
-  <uap:Identity Name="DolphinPS2.NeoKrug" Publisher="CN=DolphinPS2" Version="3.3.0.0" ProcessorArchitecture="x64" />
-  <uap:Properties>
-    <uap:DisplayName>НеоКруг — Поворот экрана</uap:DisplayName>
-    <uap:PublisherDisplayName>DolphinPS2</uap:PublisherDisplayName>
-    <uap:Logo>Assets\StoreLogo.png</uap:Logo>
-  </uap:Properties>
-  <uap:Dependencies>
-    <uap:TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
-  </uap:Dependencies>
-  <uap:Resources>
-    <uap:Resource Language="ru-RU" />
-    <uap:Resource Language="en-US" />
-  </uap:Resources>
-  <uap:Applications>
-    <uap:Application Id="NeoKrugApp" Executable="NeoKrug.exe" EntryPoint="Windows.FullTrustApplication">
-      <uap:VisualElements DisplayName="НеоКруг — Поворот экрана" Description="Неоновый HUD-контроллер ориентации дисплеев, умной адаптации осей мыши и панели задач Windows 11" BackgroundColor="transparent" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png">
+<Package
+  xmlns="http://://microsoft.com/foundation/windows10"
+  xmlns:uap="http://://microsoft.com/uap/windows10"
+  xmlns:rescap="http://://microsoft.com/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  
+
+  <Properties>
+    <DisplayName>NeoKrug — Screen Rotate HUD</DisplayName>
+    <PublisherDisplayName>DolphinPS2</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="ru-RU" />
+    <Resource Language="en-US" />
+  </Resources>
+
+  <Applications>
+    <Application Id="NeoKrugApp" Executable="NeoKrug.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="NeoKrug — Screen Rotate HUD"
+        Description="Neon glass HUD controller for instant screen rotation, smart mouse axis compensation, and Windows 11 taskbar positioning"
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
         <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" Square310x310Logo="Assets\Square310x310Logo.png" />
       </uap:VisualElements>
-    </uap:Application>
-  </uap:Applications>
-  <uap:Capabilities>
+    </Application>
+  </Applications>
+
+  <Capabilities>
     <rescap:Capability Name="runFullTrust" />
-  </uap:Capabilities>
-</uap:Package>
+  </Capabilities>
+</Package>
