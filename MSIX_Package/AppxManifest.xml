@@ -8,11 +8,11 @@
   <Identity
     Name="DolphinPS2.558682DE1D4CD"
     Publisher="CN=3C43DBA0-260B-4871-841B-034314A5747D"
-    Version="3.4.1.0"
+    Version="3.4.2.0"
     ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>NeoKrug - Screen Rotate HUD</DisplayName>
+    <DisplayName>НеоКруг — Поворот экрана</DisplayName>
     <PublisherDisplayName>Dolphin_PS2</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -29,7 +29,7 @@
   <Applications>
     <Application Id="NeoKrugApp" Executable="NeoKrug.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="NeoKrug - Screen Rotate HUD"
+        DisplayName="НеоКруг — Поворот экрана"
         Description="Neon glass HUD controller for instant screen rotation, smart mouse axis compensation, and Windows 11 taskbar positioning"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
