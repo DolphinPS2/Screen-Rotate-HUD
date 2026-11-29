@@ -1,6 +1,4 @@
-﻿<p align="center">
-  <img src="app_512.png" width="160" alt="НеоКруг / NeoKrug HUD Logo" />
-</p>
+﻿<p align="center"><img src="social_preview.png" width="100%" alt="НеоКруг / NeoKrug HUD Banner" /></p>
 
 <h1 align="center">НеоКруг — Поворот экрана | NeoKrug — Screen Rotate HUD</h1>
 
@@ -96,3 +94,4 @@ Traditional screen rotation tools belong to the past: they hide deep inside driv
 ## Скачать и запустить | Download & Run
 1. Скачайте автономный файл **`NeoKrug.exe`** во вкладке [**Releases**](https://github.com) (установка .NET не требуется).
 2. Download the standalone **`NeoKrug.exe`** from [**Releases**](https://github.com) — no .NET runtime installation required.
+
