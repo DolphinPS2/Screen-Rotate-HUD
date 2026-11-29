@@ -6,3 +6,6 @@ Backups/
 *.txt
 *.user
 .vs/
+
+*.exe
+*.msix
