@@ -18,6 +18,7 @@ public class RotatorWindow : Window
     private string _selectedDevice;
     private int _currentOrientation;
     private long _blockInputUntil;
+    private TrayHelper? _tray;
 
     [StructLayout(LayoutKind.Sequential)] struct POINT { public int X; public int Y; }
     [DllImport("user32.dll")] static extern IntPtr MonitorFromPoint(POINT pt, uint dwFlags);
@@ -107,9 +108,16 @@ public class RotatorWindow : Window
             _monitorRing.SyncOrientation(_currentOrientation);
             CenterOnSelectedMonitor();
             MouseHelper.Attach(this);
+            _tray = new TrayHelper(
+                this,
+                () => { if (Visibility == Visibility.Visible) Hide(); else { Show(); Activate(); Focus(); CenterOnSelectedMonitor(); } },
+                ori => { if (Visibility != Visibility.Visible) Show(); TrySetOrientation(ori, 0); },
+                () => { foreach (var m in _monitors) DisplayHelper.SetOrientation(0, m.DeviceName); _currentOrientation = DisplayHelper.GetCurrentOrientation(_selectedDevice); _visuals.UpdateState(_currentOrientation, true); _monitorRing.SyncOrientation(_currentOrientation); CenterOnSelectedMonitor(); },
+                () => Close()
+            );
         };
 
-        Closed += (_, _) => MouseHelper.Detach();
+        Closed += (_, _) => { _tray?.Dispose(); MouseHelper.Detach(); };
         Microsoft.Win32.SystemEvents.DisplaySettingsChanged += (_, _) => Dispatcher.Invoke(() => { CenterOnSelectedMonitor(); MouseHelper.FreezeFor(200); });
     }
 
@@ -205,5 +213,6 @@ public class RotatorWindow : Window
         Top = (my + mh / 2.0) / scaleY - Height / 2.0;
     }
 }
+
 
 
