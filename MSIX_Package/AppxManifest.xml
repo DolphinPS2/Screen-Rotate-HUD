@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package
+  xmlns="http://microsoft.com"
+  xmlns:uap="http://microsoft.com"
+  xmlns:rescap="http://microsoft.com/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  
+
+  <Properties>
+    <DisplayName>НеоКруг — Поворот экрана</DisplayName>
+    <PublisherDisplayName>DolphinPS2</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="ru-RU" />
+    <Resource Language="en-US" />
+  </Resources>
+
+  <Applications>
+    <Application Id="NeoKrugApp" Executable="NeoKrug.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="НеоКруг — Поворот экрана"
+        Description="Неоновый HUD-контроллер ориентации дисплеев, умной адаптации осей мыши и панели задач Windows 11"
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" Square310x310Logo="Assets\Square310x310Logo.png" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

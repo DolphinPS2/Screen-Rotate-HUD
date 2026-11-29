@@ -1,0 +1,50 @@
+﻿name: Build NeoKrug Release (EXE + MSIX)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Publish Standalone NeoKrug.exe
+        run: |
+          dotnet publish srot.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o Release
+
+      - name: Package MSIX for Microsoft Store
+        shell: pwsh
+        run: |
+          Copy-Item "Release\NeoKrug.exe" "MSIX_Package\NeoKrug.exe" -Force
+          $makeAppx = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName -Descending | Select-Object -First 1
+          & $makeAppx.FullName pack /d "MSIX_Package" /p "Release\NeoKrug_x64.msix" /o
+
+      - name: Upload Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: NeoKrug-Windows-x64
+          path: |
+            Release/NeoKrug.exe
+            Release/NeoKrug_x64.msix
+
+      - name: Attach to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            Release/NeoKrug.exe
+            Release/NeoKrug_x64.msix
+          body_path: README.md
