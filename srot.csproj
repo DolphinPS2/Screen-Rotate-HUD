@@ -4,7 +4,10 @@
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
     <Nullable>enable</Nullable>
-    <AssemblyName>ScreenRotate</AssemblyName>
+    <AssemblyName>NeoKrug</AssemblyName>
+    <Product>НеоКруг — Поворот экрана</Product>
+    <Title>НеоКруг — Поворот экрана</Title>
+    <Description>НеоКруг (NeoKrug) — неоновый HUD-контроллер для поворота экрана, адаптации осей мыши и управления панелью задач Windows 11</Description>
     <ApplicationIcon>app.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>

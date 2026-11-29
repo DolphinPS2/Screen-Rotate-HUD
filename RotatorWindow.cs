@@ -25,7 +25,7 @@ public class RotatorWindow : Window
 
     public RotatorWindow()
     {
-        Title = "Screen Rotate"; Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/app.ico"));
+        Title = "НеоКруг — Поворот экрана"; Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/app.ico"));
         Width = 560; Height = 560;
         WindowStyle = WindowStyle.None;
         AllowsTransparency = true;
@@ -205,4 +205,5 @@ public class RotatorWindow : Window
         Top = (my + mh / 2.0) / scaleY - Height / 2.0;
     }
 }
+
 

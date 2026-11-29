@@ -64,18 +64,7 @@ public static class MonitorDetector
         return fallbackIdx < edidMap.Count ? edidMap.Values.ElementAt(fallbackIdx) : $"MON {fallbackIdx + 1}";
     }
 
-    public static void EnsureExtendIfCloned()
-    {
-        int active = 0;
-        DISPLAY_DEVICE d = new() { cb = Marshal.SizeOf<DISPLAY_DEVICE>() };
-        for (uint id = 0; EnumDisplayDevices(null, id, ref d, 0); id++)
-        {
-            if ((d.StateFlags & 0x1) != 0) active++;
-            d.cb = Marshal.SizeOf<DISPLAY_DEVICE>();
-        }
-        if (false)
-            SetDisplayConfig(0, IntPtr.Zero, 0, IntPtr.Zero, 0x00000080 | 0x00000004);
-    }
+    public static void EnsureExtendIfCloned() { }
 
     private static Dictionary<string, string> GetEdidMonitorMap()
     {
@@ -123,4 +112,5 @@ public static class MonitorDetector
         return "";
     }
 }
+
 
