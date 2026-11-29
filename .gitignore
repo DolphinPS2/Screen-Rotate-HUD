@@ -1,0 +1,8 @@
+﻿bin/
+obj/
+Release/
+Backups/
+*.log
+*.txt
+*.user
+.vs/
