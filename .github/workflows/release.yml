@@ -25,6 +25,9 @@ jobs:
         run: |
           dotnet publish srot.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o Release
 
+      - name: Build Inno Setup Installer
+        run: |
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "NeoKrug_Setup.iss"
       - name: Package MSIX for Microsoft Store
         shell: pwsh
         run: |
@@ -48,3 +51,4 @@ jobs:
             Release/NeoKrug.exe
             Release/NeoKrug_x64.msix
           body_path: README.md
+
