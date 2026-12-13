@@ -92,8 +92,8 @@ Traditional screen rotation tools belong to the past: they hide deep inside driv
 ---
 
 ## Скачать и запустить | Download & Run
-1. Скачайте автономный файл **`NeoKrug.exe`** во вкладке [**Releases**](https://github.com) (установка .NET не требуется).
-2. Download the standalone **`NeoKrug.exe`** from [**Releases**](https://github.com) — no .NET runtime installation required.
+1. Скачайте автономный файл **`NeoKrug.exe`** во вкладке [**Releases**](https://github.com/DolphinPS2/Screen-Rotate-HUD/releases/tag/v3.4.3#user-content-assets-list) (установка .NET не требуется).
+2. Download the standalone **`NeoKrug.exe`** from [**Releases**](https://github.com/DolphinPS2/Screen-Rotate-HUD/releases/tag/v3.4.3#user-content-assets-list) — no .NET runtime installation required.
 
 
 
