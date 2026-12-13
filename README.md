@@ -3,6 +3,11 @@
 <h1 align="center">НеоКруг — Поворот экрана | NeoKrug — Screen Rotate HUD</h1>
 
 <p align="center">
+  <a href="https://github.com/DolphinPS2/Screen-Rotate-HUD/releases/download/v3.4.3/NeoKrug_Setup_v3.4.3.exe"><img src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows"/></a>
+  <a href="https://github.com/DolphinPS2/Screen-Rotate-HUD/releases/tag/v3.4.3#user-content-assets-list"><img src="https://img.shields.io/badge/All-Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="All Releases"/></a>
+</p>
+
+<p align="center">
   <b>Футуристичный неоновый контроллер ориентации дисплеев, умной адаптации осей мыши и панели задач для Windows 10 / Windows 11.</b><br/>
   <i>A futuristic neon glass HUD controller for instant screen rotation, smart mouse axis compensation, and Windows 11 taskbar positioning.</i>
 </p>
